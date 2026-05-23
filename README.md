@@ -13,7 +13,7 @@
 </div>
 
 ## About
-- I am a Pre-final year computer science student at SGGSIE&T, Nanded.
+- I am a Final year computer science student at SGGSIE&T, Nanded.
 - I love to explore new technologies and try to be as adaptable as possible. (We can do anything, Believe it!)
 
 
